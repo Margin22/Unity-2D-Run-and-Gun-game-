@@ -1,0 +1,588 @@
+fileFormatVersion: 2
+guid: 7dbb7c3867efdb943bfb53d333f2ded5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: McSmashing
+  - first:
+      213: 21300002
+    second: McSmashing MegaTileSheet_0
+  - first:
+      213: 21300004
+    second: McSmashing MegaTileSheet_1
+  - first:
+      213: 21300006
+    second: McSmashing MegaTileSheet_2
+  - first:
+      213: 21300008
+    second: McSmashing MegaTileSheet_3
+  - first:
+      213: 21300010
+    second: McSmashing MegaTileSheet_4
+  - first:
+      213: 21300012
+    second: McSmashing MegaTileSheet_5
+  - first:
+      213: 21300014
+    second: McSmashing MegaTileSheet_6
+  - first:
+      213: 21300016
+    second: McSmashing MegaTileSheet_7
+  - first:
+      213: 21300018
+    second: McSmashing MegaTileSheet_8
+  - first:
+      213: 21300020
+    second: McSmashing MegaTileSheet_9
+  - first:
+      213: 21300022
+    second: McSmashing MegaTileSheet_10
+  - first:
+      213: 21300024
+    second: McSmashing MegaTileSheet_11
+  - first:
+      213: 21300026
+    second: McSmashing MegaTileSheet_12
+  - first:
+      213: 21300028
+    second: McSmashing MegaTileSheet_13
+  - first:
+      213: 21300030
+    second: McSmashing MegaTileSheet_26
+  - first:
+      213: 21300032
+    second: McSmashing MegaTileSheet_27
+  - first:
+      213: 21300034
+    second: McSmashing MegaTileSheet_28
+  - first:
+      213: 21300036
+    second: McSmashing MegaTileSheet_29
+  - first:
+      213: 21300038
+    second: McSmashing MegaTileSheet_30
+  - first:
+      213: 21300040
+    second: McSmashing MegaTileSheet_31
+  - first:
+      213: 21300042
+    second: McSmashing MegaTileSheet_32
+  - first:
+      213: 21300044
+    second: McSmashing MegaTileSheet_33
+  - first:
+      213: 21300046
+    second: McSmashing MegaTileSheet_34
+  - first:
+      213: 21300048
+    second: McSmashing MegaTileSheet_52
+  - first:
+      213: 21300050
+    second: McSmashing MegaTileSheet_54
+  - first:
+      213: 21300052
+    second: McSmashing MegaTileSheet_57
+  - first:
+      213: 21300054
+    second: McSmashing MegaTileSheet_58
+  - first:
+      213: 21300056
+    second: McSmashing MegaTileSheet_60
+  - first:
+      213: 21300058
+    second: McSmashing MegaTileSheet_62
+  - first:
+      213: 21300060
+    second: McSmashing MegaTileSheet_64
+  - first:
+      213: 21300062
+    second: McSmashing MegaTileSheet_66
+  - first:
+      213: 21300064
+    second: McSmashing MegaTileSheet_68
+  - first:
+      213: 21300066
+    second: McSmashing MegaTileSheet_70
+  - first:
+      213: 21300068
+    second: McSmashing MegaTileSheet_72
+  - first:
+      213: 21300070
+    second: McSmashing MegaTileSheet_74
+  - first:
+      213: 21300072
+    second: McSmashing MegaTileSheet_14
+  - first:
+      213: 21300074
+    second: McSmashing MegaTileSheet_15
+  - first:
+      213: 21300076
+    second: McSmashing MegaTileSheet_16
+  - first:
+      213: 21300078
+    second: McSmashing MegaTileSheet_17
+  - first:
+      213: 21300080
+    second: McSmashing MegaTileSheet_18
+  - first:
+      213: 21300082
+    second: McSmashing MegaTileSheet_19
+  - first:
+      213: 21300084
+    second: McSmashing MegaTileSheet_20
+  - first:
+      213: 21300086
+    second: McSmashing MegaTileSheet_21
+  - first:
+      213: 21300088
+    second: McSmashing MegaTileSheet_22
+  - first:
+      213: 21300090
+    second: McSmashing MegaTileSheet_23
+  - first:
+      213: 21300092
+    second: McSmashing MegaTileSheet_24
+  - first:
+      213: 21300094
+    second: McSmashing MegaTileSheet_25
+  - first:
+      213: 21300096
+    second: McSmashing MegaTileSheet_35
+  - first:
+      213: 21300098
+    second: McSmashing MegaTileSheet_36
+  - first:
+      213: 21300100
+    second: McSmashing MegaTileSheet_37
+  - first:
+      213: 21300102
+    second: McSmashing MegaTileSheet_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 625
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84bf80eed7507d74794790d593b4e94d
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_2
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 625
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a77097100e73b224f9b48720446f153f
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_3
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 625
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c67e841d9ed2f6740bee010289366bd2
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_4
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 625
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62cc7f75bd13f0d4a9a39e3a15dbd0be
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_5
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 625
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55648112537af3643bd455b1d94020b2
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_6
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 625
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 792aa5fed70b8694cb6013ed0e75c9a5
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_7
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 625
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 384ccd48f6a75364894200ab7ae4ad34
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_8
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 625
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 203d7d7f99a1d2a4abe9c0f5a63be68a
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_9
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 625
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6c0f79e3ee6f0c48a3a7478f29e01cd
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_10
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 625
+        width: 104
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4bc7a09a27be7f4b8065430522b5418
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: McSmashing MegaTileSheet_11
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 593
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 960e64e368f55964e9c4c72a8b5a7112
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: door
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 313
+        width: 82
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e56189618e25fbb4cbccce9998487b79
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ab2289fd0758c8941b77ac511ca25fad
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      McSmashing MegaTileSheet_0: 21300002
+      McSmashing MegaTileSheet_11: 21300024
+      McSmashing MegaTileSheet_14: 21300072
+      McSmashing MegaTileSheet_15: 21300074
+      McSmashing MegaTileSheet_16: 21300076
+      McSmashing MegaTileSheet_17: 21300078
+      McSmashing MegaTileSheet_18: 21300080
+      McSmashing MegaTileSheet_19: 21300082
+      McSmashing MegaTileSheet_20: 21300084
+      McSmashing MegaTileSheet_21: 21300086
+      McSmashing MegaTileSheet_22: 21300088
+      McSmashing MegaTileSheet_23: 21300090
+      McSmashing MegaTileSheet_24: 21300092
+      McSmashing MegaTileSheet_25: 21300094
+      McSmashing MegaTileSheet_26: 21300030
+      McSmashing MegaTileSheet_27: 21300032
+      McSmashing MegaTileSheet_28: 21300034
+      McSmashing MegaTileSheet_29: 21300036
+      McSmashing MegaTileSheet_30: 21300038
+      McSmashing MegaTileSheet_31: 21300040
+      McSmashing MegaTileSheet_32: 21300042
+      McSmashing MegaTileSheet_33: 21300044
+      McSmashing MegaTileSheet_35: 21300096
+      McSmashing MegaTileSheet_36: 21300098
+      McSmashing MegaTileSheet_37: 21300100
+      McSmashing MegaTileSheet_38: 21300102
+      Player_1: 21300004
+      Player_10: 21300022
+      Player_2: 21300006
+      Player_3: 21300008
+      Player_4: 21300010
+      Player_5: 21300012
+      Player_6: 21300014
+      Player_7: 21300016
+      Player_8: 21300018
+      Player_9: 21300020
+      door: 21300046
+      enemy_1: 21300048
+      enemy_10: 21300066
+      enemy_11: 21300068
+      enemy_12: 21300070
+      enemy_2: 21300050
+      enemy_3: 21300052
+      enemy_4: 21300054
+      enemy_5: 21300056
+      enemy_6: 21300058
+      enemy_7: 21300060
+      enemy_8: 21300062
+      enemy_9: 21300064
+      wave1: 21300026
+      wave2: 21300028
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
